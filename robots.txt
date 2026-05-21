@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tool00448.aihh.ai/sitemap.xml
